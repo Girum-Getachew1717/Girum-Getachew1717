@@ -84,7 +84,7 @@ Functional React components, React Router, YouTube Data API integration, and a M
 
 ### 🍽️ Evangadi Menu
 React menu application built with class components, structured dish data, and CSS Modules.  
-🔗 **[Source Code](https://github.com/Girum-Getachew1717/EvangadiMenu)**
+🌐 **[Live Demo](https://evangadi-menu.vercel.app/)** · 🔗 **[Source Code](https://github.com/Girum-Getachew1717/EvangadiMenu)**
 
 ![Evangadi Menu page](assets/menu.jpg)
 
@@ -92,7 +92,7 @@ React menu application built with class components, structured dish data, and CS
 
 ### 🐍 Snake Game
 Browser game built with HTML5 Canvas and vanilla JavaScript featuring controls, collision detection, and score tracking.  
-🔗 **[Source Code](https://github.com/Girum-Getachew1717/evangadi-phase2-snake-game)**
+🌐 **[Live Demo](https://evangadi-phase2-snake-game.vercel.app/)** · 🔗 **[Source Code](https://github.com/Girum-Getachew1717/evangadi-phase2-snake-game)**
 
 ![Snake game board](assets/snake.jpg)
 
