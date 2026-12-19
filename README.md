@@ -68,7 +68,7 @@ React chat interface connected to an Express API with persistent **MySQL convers
 
 ### 🎬 Netflix Clone
 Responsive React + Vite streaming homepage with React Router, hero banner, and categorized movie rows.  
-🌐 **[Live Demo](https://girum-getachew1717.github.io/evangadi-phase4-week1-netflix-clone/)** · 🔗 **[Source Code](https://github.com/Girum-Getachew1717/evangadi-phase4-week1-netflix-clone)**
+🔗 **[Source Code](https://github.com/Girum-Getachew1717/evangadi-phase4-week1-netflix-clone)**
 
 ![Netflix clone homepage](assets/netflix.jpg)
 
@@ -101,8 +101,7 @@ Browser game built with HTML5 Canvas and vanilla JavaScript featuring controls, 
 ## 📂 More Practice & Projects
 
 - 🗄️ [MySQL Product Form](https://github.com/Girum-Getachew1717/evangadi-phase3-week16-mysql)
-- 🍏 [Apple Homepage (React Functional Components)](https://github.com/Girum-Getachew1717/Apple-React-Functional-Component) · [Live Demo](https://girum-getachew1717.github.io/Apple-React-Functional-Component/)
-- 🎨 [Apple Homepage with Bootstrap](https://github.com/Girum-Getachew1717/evangadi-week6-apple-bootstrap)
+- 🍏 [Apple Homepage (React Functional Components)](https://github.com/Girum-Getachew1717/Apple-React-Functional-Component)- 🎨 [Apple Homepage with Bootstrap](https://github.com/Girum-Getachew1717/evangadi-week6-apple-bootstrap)
 - 📱 [Responsive Apple Footer Accordion (jQuery)](https://github.com/Girum-Getachew1717/evangadi-phase2-week13-jquery-footer)
 - 🧩 [JavaScript Algorithm Practice](https://github.com/Girum-Getachew1717/evangadi-phase2-week11-algorithms)
 - ⚡ [DOM Manipulation & JS Events](https://github.com/Girum-Getachew1717/evangadi-phase2-week12-dom)
