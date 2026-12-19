@@ -7,8 +7,8 @@
 📍 **Anchorage, Alaska** · B.S. Computer Science (Expected June 2028)
 
 <p>
-  <a href="https://girum-getachew1717.github.io/">
-    <img src="https://img.shields.io/badge/Portfolio-girum--getachew1717.github.io-14b8a6?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+  <a href="https://girum-tegegn-portfolio.vercel.app/">
+    <img src="https://img.shields.io/badge/Portfolio-girum--tegegn--portfolio.vercel.app-14b8a6?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
   </a>
   <a href="mailto:girumgetachew157@gmail.com">
     <img src="https://img.shields.io/badge/Email-girumgetachew157%40gmail.com-ea580c?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
@@ -84,7 +84,7 @@ Functional React components, React Router, YouTube Data API integration, and a M
 
 ### 🍽️ Evangadi Menu
 React menu application built with class components, structured dish data, and CSS Modules.  
-🌐 **[Live Demo](https://girum-getachew1717.github.io/EvangadiMenu/)** · 🔗 **[Source Code](https://github.com/Girum-Getachew1717/EvangadiMenu)**
+🔗 **[Source Code](https://github.com/Girum-Getachew1717/EvangadiMenu)**
 
 ![Evangadi Menu page](assets/menu.jpg)
 
@@ -92,7 +92,7 @@ React menu application built with class components, structured dish data, and CS
 
 ### 🐍 Snake Game
 Browser game built with HTML5 Canvas and vanilla JavaScript featuring controls, collision detection, and score tracking.  
-🌐 **[Live Demo](https://girum-getachew1717.github.io/evangadi-phase2-snake-game/)** · 🔗 **[Source Code](https://github.com/Girum-Getachew1717/evangadi-phase2-snake-game)**
+🔗 **[Source Code](https://github.com/Girum-Getachew1717/evangadi-phase2-snake-game)**
 
 ![Snake game board](assets/snake.jpg)
 
@@ -123,6 +123,6 @@ Browser game built with HTML5 Canvas and vanilla JavaScript featuring controls, 
 
 ### 🤝 Let's Connect
 
-🌐 **[Portfolio](https://girum-getachew1717.github.io/)** · ✉️ **[girumgetachew157@gmail.com](mailto:girumgetachew157@gmail.com)**
+🌐 **[Portfolio](https://girum-tegegn-portfolio.vercel.app/)** · ✉️ **[girumgetachew157@gmail.com](mailto:girumgetachew157@gmail.com)**
 
 </div>
